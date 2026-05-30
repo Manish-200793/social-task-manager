@@ -1,0 +1,10 @@
+# SQLite Database File (local sandbox database)
+database.sqlite
+
+# Local developer scratchpad & testing logs
+scratch/
+otp_debug_log.txt
+
+# Session / System temporary files
+.DS_Store
+Thumbs.db
